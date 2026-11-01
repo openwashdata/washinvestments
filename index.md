@@ -1,7 +1,5 @@
 # washinvestments
 
-A data package published by [openwashdata](https://openwashdata.org).
-
 The goal of washinvestments is to provide users documentation on the
 data set published alongside the article “Multilateral development banks
 investment behaviour in water and sanitation: Findings and lessons from
@@ -220,6 +218,8 @@ Data are available as
 [CC-BY](https://github.com/openwashdata/washinvestments/blob/main/LICENSE.md).
 
 ## Citation
+
+Published by openwashdata, <https://openwashdata.org>.
 
 To cite this package, please use:
 
