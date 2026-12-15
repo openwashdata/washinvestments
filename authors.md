@@ -37,3 +37,20 @@ Sanitation.”
       keywords = {open data,washdata,multilateral development banks,investment,water supply,sanitation,Africa,Asia,africa,asia,mdb,open-data,r,wash,water},
       version = {0.0.2},
     }
+
+Heidler A, Nesi M, Nikiema J, Lüthi C (2023). “Multilateral development
+banks investment behaviour in water and sanitation: Findings and lessons
+from 60 years of investment projects in Africa and Asia.” *Journal of
+Water, Sanitation and Hygiene for Development*, **13**(5), 362–374.
+[doi:10.2166/washdev.2023.004](https://doi.org/10.2166/washdev.2023.004).
+
+    @Article{heidler_etall:2023,
+      title = {Multilateral development banks investment behaviour in water and sanitation: Findings and lessons from 60 years of investment projects in Africa and Asia},
+      author = {Andri Heidler and Muhil Nesi and Josiane Nikiema and Christoph Lüthi},
+      year = {2023},
+      journal = {Journal of Water, Sanitation and Hygiene for Development},
+      volume = {13},
+      number = {5},
+      pages = {362--374},
+      doi = {10.2166/washdev.2023.004},
+    }
