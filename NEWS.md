@@ -4,3 +4,4 @@
 * The CSV and the XLSX export are written from the same object. The XLSX file is now `inst/extdata/washinvestments.xlsx`; the old `washinvestments_utf8.xlsx`, in which the invalid characters were removed, is gone (#5).
 * The exact duplicate row for project 53284-001 is removed, so the data have 1,872 records instead of 1,873 (#5).
 * The region "Nothern Europe" is corrected to "Northern Europe" (#5).
+* Four variable names in the dictionary and the documentation are written as in the data: `amount_total_2020usd`, `amount_mdb_2020usd`, `primary_c` and `secondary_c`. The data are unchanged by this.

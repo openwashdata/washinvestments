@@ -156,12 +156,12 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "amounttotal_2020usd",
+      "name": "amount_total_2020usd",
       "description": "The total amount that is being invested in the project in 2020 USD"
     },
     {
       "@type": "PropertyValue",
-      "name": "amountmdb_2020usd",
+      "name": "amount_mdb_2020usd",
       "description": "The value for the amount committed for the investment project that is provided by the bank identified in the MDB variable in 2020 USD"
     },
     {
@@ -256,12 +256,12 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "primaryc",
+      "name": "primary_c",
       "description": "Number of primary cities targeted in a project: Numbers = the number of primary cities targeted in a project, MULTI = An uncountable number of primary cities are addressed under the project. This is mainly true for regional or national projects that do not explicitly mention all cities."
     },
     {
       "@type": "PropertyValue",
-      "name": "secondaryc",
+      "name": "secondary_c",
       "description": "Number of secondary cities targeted in a project: Numbers = the number of secondary cities targeted in a project and MULTI = An uncountable number of primary cities are addressed under the project"
     },
     {
