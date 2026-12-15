@@ -4,7 +4,8 @@
 # ------------------------------------------------
  
 cff-version: 1.2.0
-message: 'To cite package "washinvestments" in publications use:'
+message: If you use this dataset, please cite both the data package and the original
+  article listed under references.
 type: dataset
 license: CC-BY-4.0
 title: 'washinvestments: Multilateral Development Bank Investment in Water and Sanitation'
@@ -59,4 +60,26 @@ keywords:
 - r
 - wash
 - water
+references:
+- type: article
+  title: 'Multilateral development banks investment behaviour in water and sanitation:
+    Findings and lessons from 60 years of investment projects in Africa and Asia'
+  authors:
+  - family-names: Heidler
+    given-names: Andri
+    orcid: https://orcid.org/0000-0003-2138-4675
+  - family-names: Nesi
+    given-names: Muhil
+  - family-names: Nikiema
+    given-names: Josiane
+    orcid: https://orcid.org/0000-0001-8802-0564
+  - family-names: Lüthi
+    given-names: Christoph
+  journal: Journal of Water, Sanitation and Hygiene for Development
+  year: '2023'
+  volume: '13'
+  issue: '5'
+  doi: 10.2166/washdev.2023.004
+  start: '362'
+  end: '374'
 

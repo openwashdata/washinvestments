@@ -68,7 +68,22 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -80,6 +95,7 @@
     "name": "Global, 149 countries in Africa, Asia, Latin America and the Caribbean, Europe and Oceania"
   },
   "temporalCoverage": "1963-01-01/2020-12-31",
+  "isBasedOn": ["https://doi.org/10.2166/washdev.2023.004"],
   "variableMeasured": [
     {
       "@type": "PropertyValue",

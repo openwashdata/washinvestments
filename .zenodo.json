@@ -1,0 +1,52 @@
+{
+  "title": "Multilateral Development Bank Investment in Water and Sanitation",
+  "description": "<p>Dataset on multilateral development bank (MDB) investment in water supply and sanitation: 1,872 project records of the World Bank, the African Development Bank and the Asian Development Bank, approved between 1963 and 2020, compiled to assess territorial trends, technology choices, distribution of financial burdens, and reforms to institutional arrangements. Most records are for projects in Africa and Asia.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/washinvestments/\">https://openwashdata.github.io/washinvestments/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Götschmann, Margaux",
+      "orcid": "0009-0002-2567-3343"
+    },
+    {
+      "name": "Heidler, Andri",
+      "orcid": "0000-0003-2138-4675"
+    },
+    {
+      "name": "Nesi, Muhil"
+    },
+    {
+      "name": "Nikiema, Josiane",
+      "orcid": "0000-0001-8802-0564"
+    },
+    {
+      "name": "Lüthi, Christoph"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "multilateral development banks", "investment", "water supply", "sanitation", "Africa", "Asia"],
+  "version": "0.0.2",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/washinvestments",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/washinvestments/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.2166/washdev.2023.004",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}
